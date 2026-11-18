@@ -51,6 +51,25 @@ async function main() {
   const user = await api('/user');
   if (!user.ok || user.data.login?.toLowerCase() !== owner.toLowerCase()) throw new Error('The authenticated account does not match the project owner.');
   console.log(JSON.stringify({authenticatedOwner: owner, workflowScope: user.scopes.split(',').map(value => value.trim()).includes('workflow')}));
+  if (process.argv.includes('--dispatch-staged')) {
+    const checkout=resolve(root,'../.tool-cache/pages-release');
+    const local=spawnSync('git',['rev-parse','HEAD'],{cwd:checkout,encoding:'utf8',windowsHide:true});
+    const head=await api(resource+'/git/ref/heads/main');
+    if(local.status!==0||!head.ok||head.data.object.sha!==local.stdout.trim())throw Error('Hosting checkout differs from remote main');
+    const checksum=(await readFile(resolve(checkout,'room-zero-release.sha256'),'utf8')).split(/\s+/)[0];
+    const archive=await readFile(resolve(checkout,'room-zero-release.zip'));
+    if(createHash('sha256').update(archive).digest('hex')!==checksum)throw Error('Local staged release checksum differs');
+    const remote=await api(resource+'/contents/room-zero-release.zip?ref=main');
+    const blob=createHash('sha1').update('blob '+archive.length+'\0').update(archive).digest('hex');
+    if(!remote.ok||remote.data.sha!==blob)throw Error('The published Git blob differs from the verified archive');
+    const receipt={headSha:head.data.object.sha,zipSha256:checksum,expectedSite:`https://${owner.toLowerCase()}.github.io/${repository}/`};
+    await mkdir(folder,{recursive:true});
+    await writeFile(resolve(folder,'publication.json'),JSON.stringify(receipt,null,2));
+    const result=await api(resource+'/actions/workflows/pages.yml/dispatches','POST',{ref:'main'});
+    if(result.status!==204&&result.status!==200)throw Error('Pages dispatch HTTP '+result.status);
+    console.log(JSON.stringify({...receipt,dispatched:true}));
+    return;
+  }
   if (process.argv.includes('--status')) {
     const receipt = JSON.parse(await readFile(resolve(folder,'publication.json'),'utf8'));
     const result = await api(resource + '/actions/workflows/pages.yml/runs?event=workflow_dispatch&per_page=5');

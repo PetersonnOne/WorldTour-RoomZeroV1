@@ -9,3 +9,7 @@ output/
 .private/
 *.log
 *.tsbuildinfo
+
+# Local submission files
+Submission Video Workspace/
+Submit Projects/

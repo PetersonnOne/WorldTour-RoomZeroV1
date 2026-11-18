@@ -1,0 +1,40 @@
+name: Publish playable release
+on:
+  push:
+    branches: [main]
+    paths:
+      - room-zero-release.zip
+      - room-zero-release.sha256
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack verified static release
+        run: |
+          mkdir site
+          sha256sum --check room-zero-release.sha256
+          unzip -q room-zero-release.zip -d site
+          test -f site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

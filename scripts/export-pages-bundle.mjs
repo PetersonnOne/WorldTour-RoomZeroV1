@@ -40,6 +40,6 @@ if(process.argv.includes('--stage')){
  await mkdir(resolve(checkout,'.github/workflows'),{recursive:true});
  await copyFile(zip,resolve(checkout,'room-zero-release.zip'));
  await copyFile(resolve(folder,'room-zero-release.sha256'),resolve(checkout,'room-zero-release.sha256'));
- await copyFile(resolve(root,'release/pages-bundle.yml'),resolve(checkout,'.github/workflows/pages-bundle.yml'));
+ await copyFile(resolve(root,'release/pages-bundle.yml'),resolve(checkout,'.github/workflows/pages.yml'));
 }
 console.log(JSON.stringify(receipt));
