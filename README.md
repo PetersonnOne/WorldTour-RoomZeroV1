@@ -4,6 +4,8 @@
 
 [Play the GitHub Pages judging build](https://petersonnone.github.io/world-tour-room-zero/) · [Watch the 2:50 gameplay walkthrough](https://youtu.be/sO75zv654X4)
 
+[Open the illustrated Player Manual (PDF)](docs/WorldTour-RoomZero-Player-Manual.pdf) for controls, routes through all three cities, and optional puzzle solutions.
+
 World Tour: Room Zero is a seated, hands-first travel mystery built with Meta’s Immersive Web SDK (IWSDK) and WebXR. Explore three miniature cities, collect competing accounts, then step into Room Zero to rebuild the event with your own hands. The portal needs Vita to power it and a finding backed by evidence to open it.
 
 ![Player experience infographic showing real emulator views of London, Paris, Cairo, the evidence bench, and the explore, reconstruct, travel loop](docs/images/WorldTour-RoomZero-01-Player-Experience.png)

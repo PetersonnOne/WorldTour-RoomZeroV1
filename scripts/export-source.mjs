@@ -29,7 +29,8 @@ async function copy(name){
 }
 for(const name of ['src','server','tests','public','scripts','release/licenses','release/pages-bundle.yml','package.json','package-lock.json','iwsdk.config.json','tsconfig.json','tsconfig.server.json','vite.config.ts','index.html','.nvmrc','.env.example','AGENTS.md','README.md',
   'docs/images/WorldTour-RoomZero-01-Player-Experience.png',
-  'docs/images/WorldTour-RoomZero-02-Runtime-Architecture.png']){
+  'docs/images/WorldTour-RoomZero-02-Runtime-Architecture.png',
+  'docs/WorldTour-RoomZero-Player-Manual.pdf']){
   try{await copy(name);}catch(error){if(error.code!=='ENOENT')throw error;}
 }
 const sourceIgnores = [
