@@ -10,6 +10,7 @@ if(!['left','right'].includes(side)||!['london','paris','cairo'].includes(throug
 const device='hand-'+side;
 const audioReview=args.includes('--audio-review');
 const dossier=args.includes('--dossier');
+const filming=args.includes('--capture');
 const folder=resolve('artifacts',args.includes('--experience')?'experience-'+side:dossier?'dossier-review':audioReview?'audio-playtest':'journey-'+through+'-'+side);
 await mkdir(folder,{recursive:true});
 const read=async file=>JSON.parse(await readFile('scripts/'+file,'utf8'));
@@ -21,6 +22,17 @@ const check=(selector,expectText)=>({name:'ui_inspect',arguments:{entityIndex:'$
 const photo=name=>({name:'browser_screenshot',arguments:{},saveImage:resolve(folder,name+'.png')});
 const pose=(target,x,y,z)=>({name:'xr_set_transform',arguments:{device:target,position:{x,y,z},orientation:{pitch:0,yaw:0,roll:0}}});
 const look=(target,x,y,z)=>({name:'xr_look_at',arguments:{device:target,target:{x,y,z}}});
+const camera=(name)=>({name:'xr_set_transform',arguments:{device:'headset',...({
+  overview:{position:{x:0,y:1.6,z:0},orientation:{pitch:0,yaw:0,roll:0}},
+  bench:{position:{x:0,y:1.35,z:-.3},orientation:{pitch:-20,yaw:0,roll:0}},
+  read:{position:{x:0,y:1.52,z:-.4},orientation:{pitch:0,yaw:0,roll:0}},
+  city:{position:{x:0,y:1.45,z:-.2},orientation:{pitch:-18,yaw:0,roll:0}},
+  cityLeft:{position:{x:-.08,y:1.45,z:-.2},orientation:{pitch:-18,yaw:-8,roll:0}},
+}[name])}});
+const take=(name,seconds=45)=>({captureStart:name,seconds});
+const cut=()=>({captureEnd:true});
+const readView=()=>[camera('overview'),click('preview-read','preview-controls'),camera('read')];
+const benchView=()=>[click('preview-bench','preview-controls'),camera('bench')];
 
 const useHand=source=>structuredClone(source).map(step=>{
   delete step.saveImage;
@@ -99,6 +111,7 @@ if(args.includes('--repeat')){
   steps.push(click('welcome-start','welcome-view','welcome-actions'));
 }
 steps.push(click('profile-detective','tour-view','profile-row'));
+if(filming)steps.push(click('settings','controls-row'),...(args.includes('--repeat')?[]:[click('event-voice','settings-view','feedback-options')]),check('#event-voice-label','Sarah events: off'),click('settings','controls-row'),click('pause','controls-row'),check('#assist-label','Relaxed: on'));
 
 for(const [index,chapter] of chapters.entries()){
   steps.push(check('#chapter-title',chapter.title),check('#travel-notebook','Discoveries 0/4'),check('#energy-ledger','Secured 0/80'));
@@ -130,6 +143,9 @@ for(const [index,chapter] of chapters.entries()){
   if(chapter.id==='cairo'){
     steps.push(check('#preview-mode-label','Preview: overview'),photo('03-cairo-seated'));
   }
+  if(filming)steps.push(camera('cityLeft'),take(chapter.id+'-city-reveal',8),
+    {name:'xr_animate_to',arguments:{device:'headset',position:{x:.08,y:1.45,z:-.2},orientation:{pitch:-18,yaw:8,roll:0},duration:3}},
+    {waitMs:3000},cut(),camera('overview'));
 
   const route=useHand(routeSource);
   for(const step of route){
@@ -140,7 +156,17 @@ for(const [index,chapter] of chapters.entries()){
       step.expectText='Lumen 1';
     }
   }
-  steps.push(...route,check('#lab-claim',chapter.claim),check('#lab-heading','ROOM ZERO'),check('#lab-question','?'),check('#preview-mode-label','Preview: bench'),photo('bench-'+chapter.id));
+  if(filming){
+    let firstMeet=true;
+    for(const step of route){
+      if(step.uiClick==='meet'&&firstMeet){steps.push(take(chapter.id+'-exploration'));firstMeet=false;}
+      if(step.aimEntity){steps.push(cut(),take(chapter.id+'-lumen',30));}
+      steps.push(step);
+      if(step.expectText==='Lumen 1')steps.push(cut());
+    }
+  }else steps.push(...route);
+  steps.push(check('#lab-claim',chapter.claim),check('#lab-heading','ROOM ZERO'),check('#lab-question','?'),check('#preview-mode-label','Preview: bench'),photo('bench-'+chapter.id));
+  if(filming)steps.push(take(chapter.id+'-room-zero-question',15),...readView(),{waitMs:2000},cut(),...benchView(),take(chapter.id+'-hands'));
   const proof=useHand(proofSource);
   for(const step of proof){
     if(step.uiClick==='time-pulse')step.uiClick=chapter.time;
@@ -155,7 +181,16 @@ for(const [index,chapter] of chapters.entries()){
       click('debrief-next','lab-view','debrief-view','debrief-controls'),check('#debrief-body','YOUR NEXT STEP'),
       photo('finding-'+chapter.id),click('debrief-prev','lab-view','debrief-view','debrief-controls'),check('#debrief-body','STILL UNKNOWN'));
   }
-  steps.push(...proof);
+  if(filming){
+    for(const step of proof){
+      if(step.uiClick==='return-tour')steps.push(cut());
+      steps.push(step);
+      if(step.expectText==='Evidence: 3/3')steps.push(cut(),...readView(),take(chapter.id+'-reconstruction-test'));
+      if(step.expectText==='Contradiction proved')steps.push(cut(),...benchView(),take(chapter.id+'-supported-light-path',8),{waitMs:6000},cut(),...readView(),take(chapter.id+'-earned-finding'));
+      if(step.uiClick==='return-tour')steps.push(camera('city'),take(chapter.id+'-portal',30));
+    }
+    steps.push({waitMs:2000},cut(),camera('overview'));
+  }else steps.push(...proof);
   const next=chapters[index+1];
   if(next)steps.push(check('#departure-heading','PORTAL READY / '+next.id.toUpperCase()));
   if(chapter.id===through)break;

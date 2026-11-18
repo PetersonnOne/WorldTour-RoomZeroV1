@@ -1,5 +1,6 @@
 import { BoxGeometry, ExtrudeGeometry, Group, Mesh, MeshStandardMaterial, Quaternion, Shape, Vector3 } from '@iwsdk/core';
 import { box, DetailBatch, london, unitBox, unitLeaf, unitPole } from './london-materials.js';
+import {batchStaticCity} from './static-city-batches.js';
 
 const limestone = new MeshStandardMaterial({color:'#ead6ae',roughness:.88});
 const slate = new MeshStandardMaterial({color:'#3d4e60',roughness:.78});
@@ -148,5 +149,5 @@ export function makeParisTabletop(): Group {
     }
   }
   details.finish(root);
-  return root;
+  return batchStaticCity(root);
 }

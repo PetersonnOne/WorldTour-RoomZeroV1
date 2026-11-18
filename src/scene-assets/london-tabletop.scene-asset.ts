@@ -2,6 +2,7 @@ import {Group,Mesh,Vector3,TorusGeometry} from '@iwsdk/core';
 import {LoftSurface,surfaceFrame,placeOnSurface} from './lib/hardsurface.js';
 import {london,box,DetailBatch,unitBox,unitPole,unitLeaf} from './london-materials.js';
 import {terrace,marketStall} from './london-architecture.js';
+import {batchStaticCity} from './static-city-batches.js';
 
 // Original stylized chapter miniature, not a geographic reconstruction.
 // Retains the original 0.88 x 0.50 m footprint, Y-up and +Z towards the player.
@@ -70,5 +71,5 @@ export function makeLondonTabletop():Group{
   const rim=new Mesh(new TorusGeometry(.016,.001,5,24),london.edge);rim.name='Compass rim';compass.add(rim);
   box(compass,'Compass north bar',.002,.024,.001,0,0,0,london.edge,.0002);
   box(compass,'Compass east bar',.024,.002,.001,0,0,0,london.edge,.0002);root.add(compass);
-  return root;
+  return batchStaticCity(root);
 }

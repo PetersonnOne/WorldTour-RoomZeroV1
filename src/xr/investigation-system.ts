@@ -72,6 +72,11 @@ export class InvestigationSystem extends createSystem({
   private previousLab=false;
 
   init(): void {
+    // The local emulator draws two high-resolution eyes on an older desktop GPU.
+    // Reduce the raster cost while preserving geometry and the viewing angle.
+    // This affects development emulation before XR starts; headset builds retain
+    // their normal resolution. Public WebXRManager API, no camera override.
+    if(import.meta.env.DEV&&Object.prototype.hasOwnProperty.call(navigator,'xr')&&!this.world.renderer.xr.isPresenting)this.world.renderer.xr.setFramebufferScaleFactor(.5);
     if(import.meta.env.DEV)this.cleanupFuncs.push(devRecorder(this.world.renderer.domElement,this.host));
     this.panel = this.world.requireSceneObject<UIKitMLAsset>('case-panel');
     this.workspace=this.world.requireSceneObject('workspace');

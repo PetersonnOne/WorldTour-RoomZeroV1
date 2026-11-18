@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, copyFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 import {previewInputPoint} from '../src/application/preview-frame.ts';
+import {captureDriver} from './capture-driver.mjs';
 const projectRoot=fileURLToPath(new URL('../',import.meta.url));
 const bridgeEnv={...process.env,PLAYWRIGHT_BROWSERS_PATH:resolve(projectRoot,'../.tool-cache/browsers')};
 if(process.platform==='win32'&&!bridgeEnv.NODE_OPTIONS?.includes('--use-system-ca'))bridgeEnv.NODE_OPTIONS=[bridgeEnv.NODE_OPTIONS,'--use-system-ca'].filter(Boolean).join(' ');
@@ -77,7 +78,13 @@ try {
     const tx=2*(qy*z-qz*y),ty=2*(qz*x-qx*z),tz=2*(qx*y-qy*x);
     return {x:px+x+qw*tx+qy*tz-qz*ty,y:py+y+qw*ty+qz*tx-qx*tz,z:pz+z+qw*tz+qx*ty-qy*tx};
   };
+  const capture=captureDriver(async(name,args)=>{
+    const result=await request('tools/call',{name,arguments:bound(args)});
+    if(result.isError)throw Error('Recording SDK command failed: '+name);
+    return payload(result);
+  },projectRoot);
   for(const step of steps) {
+    if(await capture(step))continue;
     if(step.waitMs!==undefined){
       if(!Number.isInteger(step.waitMs)||step.waitMs<0||step.waitMs>15000)throw Error('Use a bounded local wait of at most fifteen seconds.');
       await new Promise(done=>setTimeout(done,step.waitMs));console.log(JSON.stringify({waitMs:step.waitMs}));continue;

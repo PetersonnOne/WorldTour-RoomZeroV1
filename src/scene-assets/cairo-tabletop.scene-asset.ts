@@ -1,6 +1,7 @@
 import { Group, MeshStandardMaterial } from '@iwsdk/core';
 import { box, DetailBatch, london, unitBox, unitLeaf, unitPole } from './london-materials.js';
 import { cairoTower, felucca, gizaGroup, limestone, plaster, quayBuilding } from './cairo-landmarks.js';
+import {batchStaticCity} from './static-city-batches.js';
 
 const nile=new MeshStandardMaterial({color:'#237f8c',roughness:.39,metalness:.12});
 const quay=new MeshStandardMaterial({color:'#b99265',roughness:.92});
@@ -66,5 +67,5 @@ export function makeCairoTabletop():Group {
     }
   }
   details.finish(board);
-  return board;
+  return batchStaticCity(board);
 }
