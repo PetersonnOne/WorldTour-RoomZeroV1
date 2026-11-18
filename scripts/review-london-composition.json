@@ -1,0 +1,25 @@
+[
+  {
+    "name": "scene_render_file",
+    "arguments": {
+      "path": "public/scenes/main.iwsdk.scene.json",
+      "viewId": "hero",
+      "width": 512,
+      "height": 512
+    },
+    "saveImage": "artifacts/london-scene-hero.png",
+    "saveResult": "artifacts/london-scene-hero.json"
+  },
+  {
+    "name": "scene_open",
+    "arguments": {
+      "path": "public/scenes/main.iwsdk.scene.json"
+    },
+    "saveResult": "artifacts/london-scene-open.json"
+  },
+  {
+    "name": "scene_get_state",
+    "arguments": {},
+    "saveResult": "artifacts/london-scene-state.json"
+  }
+]

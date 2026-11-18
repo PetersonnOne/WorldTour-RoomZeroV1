@@ -1,0 +1,12 @@
+[
+ {"name":"ecs_find_entities","arguments":{"namePattern":"^Case Panel$"},"entityRef":"panel"},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":"#notebook"}},
+ {"name":"xr_set_transform","arguments":{"device":"hand-right","position":{"x":-0.1,"y":1.0,"z":-0.35},"orientation":{"pitch":0,"yaw":0,"roll":0}}},
+ {"name":"xr_set_select_value","arguments":{"device":"hand-right","value":1}},
+ {"name":"ecs_find_entities","arguments":{"withComponents":["Evidence","Grabbed"]},"saveResult":"artifacts/near-hand-grab.json"},
+ {"name":"xr_set_transform","arguments":{"device":"hand-right","position":{"x":0.04,"y":1.0,"z":-0.56}}},
+ {"name":"xr_set_select_value","arguments":{"device":"hand-right","value":0}},
+ {"name":"ecs_find_entities","arguments":{"namePattern":"^Shutter$"},"entityRef":"shutter"},
+ {"name":"ecs_query_entity","arguments":{"entityIndex":"$shutter"},"saveResult":"artifacts/shutter-after-move.json"},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":"#notebook"}}
+]

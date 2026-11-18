@@ -1,0 +1,11 @@
+[
+  {
+    "name": "browser_reload_page",
+    "arguments": {}
+  },
+  {
+    "name": "runtime_list_targets",
+    "arguments": {},
+    "saveResult": "artifacts/reloaded-runtime-targets.json"
+  }
+]

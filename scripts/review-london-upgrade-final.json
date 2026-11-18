@@ -1,0 +1,8 @@
+[
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"material","width":640,"height":480},"saveImage":"artifacts/london-upgrade-final-map-material.png","saveResult":"artifacts/london-upgrade-final-map-material.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"clay","width":640,"height":480},"saveImage":"artifacts/london-upgrade-final-map-clay.png","saveResult":"artifacts/london-upgrade-final-map-clay.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"avatar","mode":"material","width":640,"height":480},"saveImage":"artifacts/london-upgrade-final-avatar-material.png","saveResult":"artifacts/london-upgrade-final-avatar-material.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"avatar","mode":"clay","width":640,"height":480},"saveImage":"artifacts/london-upgrade-final-avatar-clay.png","saveResult":"artifacts/london-upgrade-final-avatar-clay.json"},
+ {"name":"scene_render_file","arguments":{"path":"public/scenes/main.iwsdk.scene.json","viewId":"hero","width":512,"height":512},"saveImage":"artifacts/london-upgrade-scene-hero.png","saveResult":"artifacts/london-upgrade-scene-hero.json"},
+ {"name":"scene_get_state","arguments":{},"saveResult":"artifacts/london-upgrade-scene-state.json"}
+]

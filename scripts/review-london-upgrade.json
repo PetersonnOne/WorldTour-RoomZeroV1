@@ -1,0 +1,7 @@
+[
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"material","width":640,"height":480},"saveImage":"artifacts/london-upgrade-map-material.png","saveResult":"artifacts/london-upgrade-map-material.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"clay","width":640,"height":480},"saveImage":"artifacts/london-upgrade-map-clay.png","saveResult":"artifacts/london-upgrade-map-clay.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"avatar","mode":"material","width":640,"height":480},"saveImage":"artifacts/london-upgrade-avatar-material.png","saveResult":"artifacts/london-upgrade-avatar-material.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"avatar","mode":"clay","width":640,"height":480},"saveImage":"artifacts/london-upgrade-avatar-clay.png","saveResult":"artifacts/london-upgrade-avatar-clay.json"},
+ {"name":"ui_render_preview","arguments":{"assetId":"case-panel","width":640,"height":480},"saveImage":"artifacts/london-upgrade-panel.png","saveResult":"artifacts/london-upgrade-panel.json"}
+]

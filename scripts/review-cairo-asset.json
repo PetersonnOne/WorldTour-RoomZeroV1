@@ -1,0 +1,14 @@
+[
+  {
+    "name": "asset_render_preview",
+    "arguments": {"assetId":"cairo-tabletop","mode":"material","width":640,"height":480},
+    "saveImage": "artifacts/journey-cairo-left/cairo-material.png",
+    "saveResult": "artifacts/journey-cairo-left/cairo-material.json"
+  },
+  {
+    "name": "asset_render_preview",
+    "arguments": {"assetId":"cairo-tabletop","mode":"clay","width":640,"height":480},
+    "saveImage": "artifacts/journey-cairo-left/cairo-clay.png",
+    "saveResult": "artifacts/journey-cairo-left/cairo-clay.json"
+  }
+]

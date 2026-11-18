@@ -1,0 +1,28 @@
+[
+  {
+    "name": "scene_get_state",
+    "arguments": {},
+    "saveResult": "artifacts/drainer-scene-after-open.json"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Drainer Robot$"
+    },
+    "saveResult": "artifacts/drainer-runtime-shell-probe.json"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Drainer Aim Target$"
+    },
+    "saveResult": "artifacts/drainer-runtime-proxy-probe.json"
+  },
+  {
+    "name": "browser_get_console_logs",
+    "arguments": {
+      "count": 25
+    },
+    "saveResult": "artifacts/drainer-before-regression-console.json"
+  }
+]

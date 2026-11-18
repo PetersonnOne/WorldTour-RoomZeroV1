@@ -1,0 +1,27 @@
+[
+  {
+    "name": "xr_get_session_status",
+    "arguments": {},
+    "saveResult": "artifacts/playtest-ready-xr.json"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#profile-heading"
+    },
+    "expectText": "LONDON"
+  },
+  {
+    "name": "browser_screenshot",
+    "arguments": {},
+    "saveImage": "artifacts/playtest-ready.png"
+  }
+]

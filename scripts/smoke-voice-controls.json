@@ -1,0 +1,232 @@
+[
+  {
+    "name": "xr_get_session_status",
+    "arguments": {}
+  },
+  {
+    "name": "xr_accept_session",
+    "arguments": {}
+  },
+  {
+    "name": "xr_set_input_mode",
+    "arguments": {
+      "mode": "hand"
+    }
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0.25,
+        "y": 1.15,
+        "z": -0.2
+      }
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "uiClick": "reset",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "uiClick": "meet",
+    "parents": [
+      "tour-view",
+      "activity-row"
+    ]
+  },
+  {
+    "uiClick": "guide-toggle",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "uiClick": "guide-voice-hold",
+    "parents": [
+      "guide-view",
+      "guide-voice-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-voice-status"
+    },
+    "expectText": "Enable online mode"
+  },
+  {
+    "uiClick": "guide-online",
+    "parents": [
+      "guide-view",
+      "guide-policy-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-online-label"
+    },
+    "expectText": "Online AI: on"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-voice-status"
+    },
+    "expectText": "Optional voice is available"
+  },
+  {
+    "uiClick": "guide-voice-toggle",
+    "parents": [
+      "guide-view",
+      "guide-voice-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-voice-toggle-label"
+    },
+    "expectText": "Allow voice: on"
+  },
+  {
+    "uiClick": "guide-voice-toggle",
+    "parents": [
+      "guide-view",
+      "guide-voice-row"
+    ]
+  },
+  {
+    "uiClick": "guide-online",
+    "parents": [
+      "guide-view",
+      "guide-policy-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-voice-status"
+    },
+    "expectText": "Microphone stopped."
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-listen-label"
+    },
+    "expectText": "Read replies: off"
+  },
+  {
+    "uiClick": "guide-evidence",
+    "parents": [
+      "guide-view",
+      "guide-question-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-answer"
+    },
+    "expectText": "Collect Arrival"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-mode"
+    },
+    "expectText": "Authored guide."
+  },
+  {
+    "name": "browser_screenshot",
+    "arguments": {},
+    "saveImage": "artifacts/guide-voice-controls-runtime.png"
+  },
+  {
+    "uiClick": "pause",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-action"
+    },
+    "expectText": "Audio and pending turn stopped"
+  },
+  {
+    "uiClick": "guide-toggle",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#energy-ledger"
+    },
+    "expectText": "Vita 20"
+  },
+  {
+    "uiClick": "pause",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "uiClick": "profile-writer",
+    "parents": [
+      "tour-view",
+      "profile-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#travel-notebook"
+    },
+    "expectText": "Discoveries 0/4"
+  },
+  {
+    "uiClick": "reset",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "uiClick": "xr-exit",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "name": "browser_get_console_logs",
+    "arguments": {
+      "count": 25
+    },
+    "saveResult": "artifacts/voice-controls-console.json"
+  }
+]

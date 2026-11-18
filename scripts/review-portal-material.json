@@ -1,0 +1,13 @@
+[
+  {
+    "name": "asset_render_preview",
+    "arguments": {
+      "assetId": "portal-terminal",
+      "mode": "material",
+      "width": 640,
+      "height": 480
+    },
+    "saveImage": "artifacts/portal-final-material.png",
+    "saveResult": "artifacts/portal-final-material.json"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "name": "asset_render_preview",
+    "arguments": {
+      "assetId": "london-tower-bridge",
+      "mode": "material",
+      "width": 640,
+      "height": 480
+    },
+    "saveImage": "artifacts/london-bridge-material.png",
+    "saveResult": "artifacts/london-bridge-material.json"
+  },
+  {
+    "name": "asset_render_preview",
+    "arguments": {
+      "assetId": "london-tower-bridge",
+      "mode": "clay",
+      "width": 640,
+      "height": 480
+    },
+    "saveImage": "artifacts/london-bridge-clay.png",
+    "saveResult": "artifacts/london-bridge-clay.json"
+  }
+]

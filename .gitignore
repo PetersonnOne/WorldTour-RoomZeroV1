@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.iwsdk/
+.tool-cache/
+artifacts/
+output/
+.env*
+!.env.example
+.private/
+*.log
+*.tsbuildinfo

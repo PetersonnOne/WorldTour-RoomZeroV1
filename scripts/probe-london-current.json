@@ -1,0 +1,23 @@
+[
+  {
+    "name": "scene_get_state",
+    "arguments": {},
+    "saveResult": "artifacts/london-current-state.json"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Tower Bridge Landmark$"
+    },
+    "expectEntityName": "Tower Bridge Landmark",
+    "entityRef": "landmark",
+    "saveResult": "artifacts/london-landmark-runtime.json"
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$landmark"
+    },
+    "saveResult": "artifacts/london-landmark-transform.json"
+  }
+]

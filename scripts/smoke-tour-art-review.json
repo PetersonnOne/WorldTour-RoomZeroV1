@@ -1,0 +1,5 @@
+[
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"material","width":640,"height":480},"saveImage":"artifacts/world-tour-map.png","saveResult":"artifacts/world-tour-map.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"clay","width":640,"height":480},"saveImage":"artifacts/world-tour-map-clay.png","saveResult":"artifacts/world-tour-map-clay.json"},
+ {"name":"ui_render_preview","arguments":{"assetId":"case-panel","width":640,"height":480},"saveImage":"artifacts/world-tour-panel.png","saveResult":"artifacts/world-tour-panel.json"}
+]

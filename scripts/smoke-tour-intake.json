@@ -1,0 +1,12 @@
+[
+ {"name":"xr_get_session_status","arguments":{}},
+ {"name":"xr_accept_session","arguments":{}},
+ {"name":"xr_set_input_mode","arguments":{"mode":"hand"}},
+ {"name":"xr_set_transform","arguments":{"device":"hand-right","position":{"x":0.25,"y":1.15,"z":-0.2}}},
+ {"name":"ecs_find_entities","arguments":{"namePattern":"^Case Panel$"},"entityRef":"panel"},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":"#tour-view"},"saveResult":"artifacts/tour-initial-layout.json"},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":"#energy-ledger"},"expectText":"Secured 0/80"},
+ {"name":"ui_render_preview","arguments":{"assetId":"case-panel","width":800,"height":800},"saveImage":"artifacts/world-tour-panel.png","saveResult":"artifacts/world-tour-panel.json"},
+ {"name":"asset_render_preview","arguments":{"assetId":"tour-map","mode":"material","width":640,"height":480},"saveImage":"artifacts/world-tour-map.png","saveResult":"artifacts/world-tour-map.json"},
+ {"name":"scene_render_file","arguments":{"path":"public/scenes/main.iwsdk.scene.json","viewId":"hero","width":800,"height":800},"saveImage":"artifacts/world-tour-hero.png","saveResult":"artifacts/world-tour-hero.json"}
+]

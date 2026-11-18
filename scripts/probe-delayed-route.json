@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#energy-ledger"
+    },
+    "saveResult": "artifacts/delayed-route-ledger.json"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#encounter-status"
+    }
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    }
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#pause-label"
+    }
+  }
+]

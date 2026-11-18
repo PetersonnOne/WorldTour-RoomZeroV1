@@ -1,0 +1,5280 @@
+[
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Shutter$"
+    },
+    "entityRef": "shutter"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Receiver$"
+    },
+    "entityRef": "receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-01-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-01-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-02-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-02-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-03-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-03-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-04-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-04-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-05-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-05-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-06-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-06-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-07-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-07-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-08-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-08-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-09-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-09-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-10-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-10-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-11-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-11-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-12-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-12-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-13-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-13-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-14-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-14-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-15-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-15-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-16-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-16-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-17-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-17-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-18-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-18-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-19-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-19-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      0,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-20-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Shutter"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": -0.14,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$shutter"
+    },
+    "expectPosition": [
+      -0.14,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/shutter-20-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-01-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-01-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-02-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-02-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-03-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-03-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-04-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-04-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-05-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-05-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-06-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-06-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-07-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-07-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-08-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-08-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-09-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-09-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-10-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-10-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-11-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-11-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-12-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-12-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-13-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-13-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-14-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-14-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-15-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-15-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-16-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-16-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-17-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-17-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-18-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-18-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-19-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-19-home.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.28,
+      0.91,
+      -0.65
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-20-dock.json"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "duration": 0.2
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "expectPosition": [
+      0.18,
+      0.91,
+      -0.44
+    ],
+    "saveResult": "artifacts/manipulation-repetitions-v1/receiver-20-home.json"
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-left",
+      "value": 0
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "hand-left",
+      "position": {
+        "x": -0.25,
+        "y": 1.15,
+        "z": -0.2
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0.25,
+        "y": 1.15,
+        "z": -0.2
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "expectEntityCount": 0,
+    "saveResult": "artifacts/manipulation-repetitions-v1/released.json"
+  }
+]

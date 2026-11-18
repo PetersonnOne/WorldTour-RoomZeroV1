@@ -1,0 +1,14 @@
+[
+  {
+    "name": "runtime_list_targets",
+    "arguments": {},
+    "saveResult": "artifacts/guide-runtime-targets.json"
+  },
+  {
+    "name": "browser_get_console_logs",
+    "arguments": {
+      "count": 25
+    },
+    "saveResult": "artifacts/guide-runtime-console.json"
+  }
+]

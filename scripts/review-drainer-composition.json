@@ -1,0 +1,18 @@
+[
+  {
+    "name": "scene_render_file",
+    "arguments": {
+      "path": "public/scenes/main.iwsdk.scene.json",
+      "viewId": "hero",
+      "width": 384,
+      "height": 384
+    },
+    "saveImage": "artifacts/drainer-scene-hero.png",
+    "saveResult": "artifacts/drainer-scene-hero.json"
+  },
+  {
+    "name": "scene_get_state",
+    "arguments": {},
+    "saveResult": "artifacts/drainer-scene-state.json"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "uiClick": "go-arrival",
+    "parents": [
+      "tour-view",
+      "route-row"
+    ]
+  },
+  {
+    "uiClick": "recover",
+    "parents": [
+      "tour-view",
+      "activity-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#energy-ledger"
+    },
+    "expectText": "Vita 10 | Secured 70/80",
+    "saveResult": "artifacts/native-recovery-restored.json"
+  },
+  {
+    "uiClick": "recover",
+    "parents": [
+      "tour-view",
+      "activity-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#energy-ledger"
+    },
+    "expectText": "Vita 10 | Secured 70/80"
+  },
+  {
+    "uiClick": "go-gate",
+    "parents": [
+      "tour-view",
+      "route-row"
+    ]
+  },
+  {
+    "uiClick": "bank",
+    "parents": [
+      "tour-view",
+      "departure-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#energy-ledger"
+    },
+    "expectText": "Secured 80/80",
+    "saveResult": "artifacts/native-recovery-banked.json"
+  },
+  {
+    "uiClick": "depart",
+    "parents": [
+      "tour-view",
+      "departure-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "Complete Room Zero first"
+  },
+  {
+    "uiClick": "open-lab",
+    "parents": [
+      "tour-view",
+      "activity-row"
+    ]
+  }
+]

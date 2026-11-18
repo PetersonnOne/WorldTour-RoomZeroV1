@@ -1,0 +1,76 @@
+[
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-mode"
+    },
+    "expectText": "AI selected an authored reply",
+    "saveResult": "artifacts/guide-online-mode.json"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#guide-answer"
+    },
+    "expectText": "Tower Bridge",
+    "saveResult": "artifacts/guide-online-answer.json"
+  },
+  {
+    "name": "browser_screenshot",
+    "arguments": {},
+    "saveImage": "artifacts/guide-online-runtime.png"
+  },
+  {
+    "uiClick": "guide-online",
+    "parents": [
+      "guide-view",
+      "guide-policy-row"
+    ]
+  },
+  {
+    "uiClick": "guide-toggle",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#energy-ledger"
+    },
+    "expectText": "Vita 20",
+    "saveResult": "artifacts/guide-progress-unchanged.json"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#travel-notebook"
+    },
+    "expectText": "Discoveries 1/4"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#pause-label"
+    },
+    "expectText": "Resume"
+  },
+  {
+    "uiClick": "pause",
+    "parents": [
+      "controls-row"
+    ]
+  }
+]

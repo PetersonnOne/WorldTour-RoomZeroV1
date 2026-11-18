@@ -1,0 +1,24 @@
+[
+  {
+    "name": "scene_render_file",
+    "arguments": {
+      "path": "public/scenes/main.iwsdk.scene.json",
+      "viewId": "hero",
+      "width": 512,
+      "height": 512
+    },
+    "saveImage": "artifacts/portal-scene-hero.png",
+    "saveResult": "artifacts/portal-scene-hero.json"
+  },
+  {
+    "name": "scene_open",
+    "arguments": {
+      "path": "public/scenes/main.iwsdk.scene.json"
+    }
+  },
+  {
+    "name": "scene_get_state",
+    "arguments": {},
+    "saveResult": "artifacts/portal-scene-state.json"
+  }
+]

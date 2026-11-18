@@ -1,0 +1,20 @@
+[
+ {"name":"ecs_find_entities","arguments":{"namePattern":"^Case Panel$"},"entityRef":"panel"},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel"},"saveResult":"artifacts/ui-layout.json"},
+ {"name":"xr_accept_session","arguments":{}},
+ {"name":"xr_get_session_status","arguments":{},"saveResult":"artifacts/xr-session.json"},
+ {"name":"xr_set_input_mode","arguments":{"mode":"hand"}},
+ {"name":"xr_set_transform","arguments":{"device":"headset","position":{"x":0,"y":1.35,"z":0.15}}},
+ {"name":"xr_look_at","arguments":{"device":"headset","target":{"x":0,"y":1.2,"z":-0.65}}},
+ {"name":"xr_set_transform","arguments":{"device":"hand-right","position":{"x":0.25,"y":1.15,"z":-0.2}}},
+ {"name":"xr_look_at","arguments":{"device":"hand-right","target":{"x":-0.28,"y":0.985,"z":-0.65}}},
+ {"name":"xr_set_select_value","arguments":{"device":"hand-right","value":1}},
+ {"name":"xr_get_select_value","arguments":{"device":"hand-right"}},
+ {"name":"xr_set_select_value","arguments":{"device":"hand-right","value":0}},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":"#notebook"},"saveResult":"artifacts/after-emitter.json"},
+ {"name":"xr_look_at","arguments":{"device":"hand-right","target":{"x":-0.06,"y":1.01,"z":-0.44}}},
+ {"name":"xr_set_select_value","arguments":{"device":"hand-right","value":1}},
+ {"name":"ecs_find_entities","arguments":{"withComponents":["Evidence","Grabbed"]},"saveResult":"artifacts/hand-grab.json"},
+ {"name":"xr_set_select_value","arguments":{"device":"hand-right","value":0}},
+ {"name":"browser_screenshot","arguments":{},"saveImage":"artifacts/runtime-revised.png"}
+]

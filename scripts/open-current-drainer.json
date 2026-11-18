@@ -1,0 +1,19 @@
+[
+  {
+    "name": "scene_open",
+    "arguments": {
+      "path": "public/scenes/main.iwsdk.scene.json"
+    },
+    "saveResult": "artifacts/drainer-scene-open.json"
+  },
+  {
+    "name": "scene_get_state",
+    "arguments": {},
+    "saveResult": "artifacts/drainer-scene-current-state.json"
+  },
+  {
+    "name": "runtime_list_targets",
+    "arguments": {},
+    "saveResult": "artifacts/drainer-runtime-targets.json"
+  }
+]

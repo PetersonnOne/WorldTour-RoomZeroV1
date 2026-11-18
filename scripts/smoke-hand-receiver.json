@@ -1,0 +1,94 @@
+[
+  {
+    "name": "xr_get_session_status",
+    "arguments": {}
+  },
+  {
+    "name": "xr_set_input_mode",
+    "arguments": {
+      "mode": "hand"
+    }
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0.18,
+        "y": 0.96,
+        "z": -0.36
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      },
+      "duration": 0.6
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 1
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "withComponents": [
+        "Evidence",
+        "Grabbed"
+      ]
+    },
+    "saveResult": "artifacts/receiver-hand-grab.json",
+    "expectEntityName": "Receiver"
+  },
+  {
+    "name": "xr_animate_to",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0.28,
+        "y": 0.96,
+        "z": -0.57
+      },
+      "duration": 0.6
+    }
+  },
+  {
+    "name": "xr_set_select_value",
+    "arguments": {
+      "device": "hand-right",
+      "value": 0
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Receiver$"
+    },
+    "entityRef": "receiver"
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$receiver"
+    },
+    "saveResult": "artifacts/receiver-hand-release.json"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "asset_render_preview",
+    "arguments": {"assetId":"paris-tabletop","mode":"material","width":640,"height":480},
+    "saveImage": "artifacts/london-paris-review/paris-material.png",
+    "saveResult": "artifacts/london-paris-review/paris-material.json"
+  },
+  {
+    "name": "asset_render_preview",
+    "arguments": {"assetId":"paris-tabletop","mode":"clay","width":640,"height":480},
+    "saveImage": "artifacts/london-paris-review/paris-clay.png",
+    "saveResult": "artifacts/london-paris-review/paris-clay.json"
+  }
+]

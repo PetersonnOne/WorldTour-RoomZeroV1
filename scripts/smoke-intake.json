@@ -1,0 +1,11 @@
+[
+  {"name":"xr_get_session_status","arguments":{}},
+  {"name":"xr_accept_session","arguments":{}},
+  {"name":"xr_get_session_status","arguments":{},"saveResult":"artifacts/xr-session.json"},
+  {"name":"xr_set_input_mode","arguments":{"mode":"hand"}},
+  {"name":"xr_set_transform","arguments":{"device":"headset","position":{"x":0,"y":1.35,"z":0.15}}},
+  {"name":"xr_look_at","arguments":{"device":"headset","target":{"x":0,"y":1.2,"z":-0.65}}},
+  {"name":"ecs_find_entities","arguments":{"namePattern":"^Case Panel$"},"saveResult":"artifacts/panel-entity.json"},
+  {"name":"browser_screenshot","arguments":{},"saveImage":"artifacts/runtime-initial.png"},
+  {"name":"browser_get_console_logs","arguments":{"count":8},"saveResult":"artifacts/runtime-console.json"}
+]

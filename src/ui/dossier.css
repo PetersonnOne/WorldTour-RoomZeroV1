@@ -1,0 +1,15 @@
+:root { color-scheme: light; font-family: 'Dossier Serif', Georgia, serif; }
+@font-face { font-family: 'Dossier Serif'; src: url('/ui/fonts/InstrumentSerif-Regular.ttf') format('truetype'); font-display: swap; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { margin: 0; background: #142b3e; }
+#scene-container { width: 100%; height: 100%; }
+.traveller-setup { position: absolute; right: 16px; top: 16px; z-index: 20; width: min(310px, calc(100vw - 48px)); max-height: 75vh; overflow: auto; box-sizing: border-box; background: #f3e5c9; color: #142b3e; padding: 14px 16px; border: 2px solid #b88b43; border-radius: 12px; box-shadow: 0 10px 32px #08152140; font: 14px/1.5 system-ui, sans-serif; }
+.traveller-setup summary { cursor: pointer; font-family: 'Dossier Serif', Georgia, serif; font-size: 20px; }
+.traveller-setup[open] summary { padding-bottom: 12px; border-bottom: 1px solid #b88b43; margin-bottom: 14px; }
+.traveller-setup label { display: block; margin: 12px 0; }
+.traveller-setup input, .traveller-setup select, .traveller-setup textarea { width: 100%; box-sizing: border-box; padding: 9px; margin-top: 6px; border: 1px solid #b88b43; border-radius: 5px; background: #fff8e8; color: #142b3e; font: inherit; }
+.traveller-setup button { padding: 10px 12px; min-height: 44px; border: 1px solid #b88b43; border-radius: 6px; background: #152f43; color: #fff4de; cursor: pointer; font: inherit; }
+.traveller-setup button:hover { background: #2e5565; }
+.traveller-setup a { color: #205953; text-underline-offset: 3px; }
+.traveller-setup :focus-visible { outline: 3px solid #22605c; outline-offset: 3px; }
+@media (max-width: 600px) { .traveller-setup { right: 8px; top: 8px; font-size: 13px; } }

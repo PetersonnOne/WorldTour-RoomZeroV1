@@ -1,0 +1,24 @@
+[
+  {
+    "name": "asset_render_preview",
+    "arguments": {
+      "assetId": "drainer-robot",
+      "mode": "material",
+      "width": 640,
+      "height": 480
+    },
+    "saveImage": "artifacts/drainer-geometry-material.png",
+    "saveResult": "artifacts/drainer-geometry-material.json"
+  },
+  {
+    "name": "asset_render_preview",
+    "arguments": {
+      "assetId": "drainer-robot",
+      "mode": "clay",
+      "width": 640,
+      "height": 480
+    },
+    "saveImage": "artifacts/drainer-geometry-clay.png",
+    "saveResult": "artifacts/drainer-geometry-clay.json"
+  }
+]

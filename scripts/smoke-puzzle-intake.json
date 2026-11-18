@@ -1,0 +1,10 @@
+[
+ {"name":"ecs_find_entities","arguments":{"namePattern":"^Case Panel$"},"entityRef":"panel"},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":".row"}},
+ {"name":"xr_set_transform","arguments":{"device":"headset","position":{"x":0,"y":1.35,"z":0.15}}},
+ {"name":"xr_look_at","arguments":{"device":"headset","target":{"x":0,"y":1.2,"z":-0.65}}},
+ {"name":"xr_animate_to","arguments":{"device":"hand-right","position":{"x":0.25,"y":1.15,"z":-0.2},"duration":0.6}},
+ {"name":"xr_look_at","arguments":{"device":"hand-right","target":{"x":-0.28,"y":0.985,"z":-0.65}}},
+ {"name":"xr_select","arguments":{"device":"hand-right","duration":0.2}},
+ {"name":"ui_inspect","arguments":{"entityIndex":"$panel","selector":"#notebook"}}
+]

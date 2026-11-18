@@ -1,0 +1,428 @@
+{
+  "version": "iwsdk.scene.v1",
+  "units": "meters",
+  "resources": {},
+  "components": {
+    "com.iwsdk.components.IBLGradient": {
+      "sky": [
+        0.68,
+        0.67,
+        0.6,
+        1
+      ],
+      "equator": [
+        0.3,
+        0.4,
+        0.45,
+        1
+      ],
+      "ground": [
+        0.1,
+        0.14,
+        0.16,
+        1
+      ],
+      "intensity": 1
+    }
+  },
+  "authoring": {
+    "views": [
+      {
+        "id": "hero",
+        "role": "hero",
+        "projection": "perspective",
+        "position": [
+          0,
+          1.45,
+          0.55
+        ],
+        "target": [
+          0,
+          1.35,
+          -0.65
+        ],
+        "fov": 58
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "exhibition-surround",
+      "name": "Desktop Exhibition",
+      "content": {
+        "type": "asset",
+        "asset": "exhibition-surround"
+      }
+    },
+    {
+      "id": "workspace",
+      "name": "Workspace Anchor",
+      "content": {
+        "type": "group"
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ]
+      },
+      "children": [
+        {
+          "id": "bench",
+          "name": "Reconstruction Bench",
+          "content": {
+            "type": "asset",
+            "asset": "bench"
+          },
+          "transform": {
+            "position": [
+              0,
+              0.9,
+              -0.65
+            ]
+          }
+        },
+        {
+          "id": "emitter",
+          "name": "Emitter",
+          "content": {
+            "type": "asset",
+            "asset": "emitter"
+          },
+          "transform": {
+            "position": [
+              -0.28,
+              0.91,
+              -0.65
+            ]
+          },
+          "components": {
+            "RayInteractable": {},
+            "Evidence": {
+              "evidenceId": "emitter"
+            }
+          }
+        },
+        {
+          "id": "shutter",
+          "name": "Shutter",
+          "content": {
+            "type": "asset",
+            "asset": "shutter"
+          },
+          "transform": {
+            "position": [
+              -0.14,
+              0.91,
+              -0.44
+            ]
+          },
+          "components": {
+            "RayInteractable": {},
+            "OneHandGrabbable": {},
+            "Evidence": {
+              "evidenceId": "shutter"
+            }
+          }
+        },
+        {
+          "id": "receiver",
+          "name": "Receiver",
+          "content": {
+            "type": "asset",
+            "asset": "receiver"
+          },
+          "transform": {
+            "position": [
+              0.18,
+              0.91,
+              -0.44
+            ]
+          },
+          "components": {
+            "RayInteractable": {},
+            "OneHandGrabbable": {},
+            "Evidence": {
+              "evidenceId": "receiver"
+            }
+          }
+        },
+        {
+          "id": "beam",
+          "name": "Reconstruction Beam",
+          "content": {
+            "type": "asset",
+            "asset": "beam"
+          },
+          "transform": {
+            "position": [
+              0,
+              0.985,
+              -0.65
+            ]
+          }
+        },
+        {
+          "id": "tour-map",
+          "name": "Travel Diorama",
+          "content": {
+            "type": "group"
+          },
+          "transform": {
+            "position": [
+              0,
+              0.916,
+              -0.65
+            ]
+          },
+          "children": [
+            {
+              "id": "tour-map-base",
+              "name": "London Route Base",
+              "content": {
+                "type": "asset",
+                "asset": "tour-map"
+              }
+            },
+            {
+              "id": "paris-tabletop",
+              "name": "Paris Route Base",
+              "content": {
+                "type": "asset",
+                "asset": "paris-tabletop"
+              }
+            },
+            {
+              "id": "cairo-tabletop",
+              "name": "Cairo Route Base",
+              "content": {
+                "type": "asset",
+                "asset": "cairo-tabletop"
+              }
+            },
+            {
+              "id": "tower-bridge",
+              "name": "Tower Bridge Landmark",
+              "content": {
+                "type": "asset",
+                "asset": "london-tower-bridge"
+              },
+              "transform": {
+                "position": [
+                  0.22,
+                  0.09497315597534181,
+                  -0.208
+                ],
+                "scale": 0.28
+              }
+            }
+          ]
+        },
+        {
+          "id": "avatar",
+          "name": "Traveller Marker",
+          "content": {
+            "type": "asset",
+            "asset": "avatar"
+          },
+          "transform": {
+            "position": [
+              -0.28,
+              0.95,
+              -0.53
+            ]
+          }
+        },
+        {
+          "id": "drainer",
+          "name": "Drainer",
+          "content": {
+            "type": "group"
+          },
+          "transform": {
+            "position": [
+              -0.05,
+              0.95,
+              -0.65
+            ]
+          },
+          "children": [
+            {
+              "id": "drainer-robot-shell",
+              "name": "Drainer Robot",
+              "content": {
+                "type": "asset",
+                "asset": "drainer-robot"
+              },
+              "transform": {
+                "position": [
+                  0,
+                  -0.014,
+                  0
+                ],
+                "scale": 0.12
+              }
+            },
+            {
+              "id": "drainer-hit",
+              "name": "Drainer Aim Target",
+              "content": {
+                "type": "asset",
+                "asset": "drainer-hit-proxy"
+              },
+              "transform": {
+                "position": [
+                  0,
+                  -0.014,
+                  0
+                ]
+              },
+              "components": {
+                "RayInteractable": {},
+                "TourTarget": {
+                  "targetId": "drainer"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "stasis",
+          "name": "Lumen Stasis",
+          "content": {
+            "type": "asset",
+            "asset": "stasis"
+          },
+          "transform": {
+            "position": [
+              -0.05,
+              0.95,
+              -0.65
+            ]
+          }
+        },
+        {
+          "id": "lumen-shot",
+          "name": "Lumen Shot",
+          "content": {
+            "type": "asset",
+            "asset": "beam"
+          },
+          "transform": {
+            "position": [
+              0,
+              0.95,
+              -0.65
+            ]
+          }
+        },
+        {
+          "id": "portal-terminal",
+          "name": "Portal Terminal",
+          "content": {
+            "type": "asset",
+            "asset": "portal-terminal"
+          },
+          "transform": {
+            "position": [
+              0.28,
+              1.024,
+              -0.53
+            ],
+            "scale": 0.16
+          }
+        },
+        {
+          "id": "portal-light",
+          "name": "Portal Charge",
+          "content": {
+            "type": "asset",
+            "asset": "portal-light"
+          },
+          "transform": {
+            "position": [
+              0.28,
+              0.982,
+              -0.53
+            ],
+            "scale": [
+              0.6,
+              0.82,
+              0.6
+            ]
+          }
+        },
+        {
+          "id": "case-panel",
+          "name": "Case Panel",
+          "content": {
+            "type": "asset",
+            "asset": "case-panel"
+          },
+          "transform": {
+            "position": [
+              0,
+              1.52,
+              -0.9
+            ],
+            "scale": 0.55
+          },
+          "components": {
+            "RayInteractable": {}
+          }
+        },
+        {
+          "id": "tabletop-celebration",
+          "name": "Tabletop Celebration",
+          "content": {
+            "type": "asset",
+            "asset": "tabletop-confetti"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fill",
+      "components": {
+        "com.iwsdk.components.AmbientLight": {
+          "color": [
+            0.7,
+            0.85,
+            1,
+            1
+          ],
+          "intensity": 0.35
+        }
+      }
+    },
+    {
+      "id": "london-key-light",
+      "name": "Warm miniature key light",
+      "transform": {
+        "position": [
+          -1,
+          3,
+          1
+        ],
+        "rotationDeg": [
+          -50,
+          -35,
+          0
+        ]
+      },
+      "components": {
+        "com.iwsdk.components.DirectionalLight": {
+          "color": [
+            1,
+            0.88,
+            0.7,
+            1
+          ],
+          "intensity": 2,
+          "castShadow": false
+        }
+      }
+    }
+  ]
+}

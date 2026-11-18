@@ -1,0 +1,13 @@
+[
+  {
+    "name": "asset_render_preview",
+    "arguments": {
+      "assetId": "drainer-robot",
+      "mode": "material",
+      "width": 640,
+      "height": 480
+    },
+    "saveImage": "artifacts/drainer-final-material.png",
+    "saveResult": "artifacts/drainer-final-material.json"
+  }
+]

@@ -1,0 +1,223 @@
+<style>
+  @font-face { font-family: 'Instrument Serif'; src: url('./fonts/InstrumentSerif-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'Dossier Sans'; src: url('./fonts/Barlow-Regular.ttf'); font-weight: 400; }
+  @font-face { font-family: 'Dossier Sans'; src: url('./fonts/Barlow-Bold.ttf'); font-weight: 700; }
+  .root { width: 116; font-family: 'Dossier Sans'; flex-direction: column; padding: 3; gap: 1.4; background-color: #f3e5c9; border-radius: 3; border-width: 0.65; border-color: #b88b43; }
+  .eyebrow { font-size: 2.5; color: #675337; }
+  .title { font-size: 5.2; font-weight: 700; color: #142b3e; }
+  .welcome-title { font-size: 6; font-weight: 700; color: #142b3e; }
+  .welcome-panel { padding: 3.2; background-color: #e8d8b5; border-radius: 1.8; gap: 2.2; flex-direction: column; }
+  .copy { font-size: 3; color: #253c49; }
+  .status { font-size: 3.2; color: #faf3df; padding: 2; background-color: #22605c; border-radius: 1.5; min-height: 8; }
+  .row { flex-direction: row; gap: 1.2; }
+  .column { flex-direction: column; gap: 1.2; }
+  .button { padding: 1.5; background-color: #152f43; border-radius: 1.2; border-width: 0.15; border-color: #b88b43; cursor: pointer; }
+  .primary { padding: 1.8; background-color: #ddb154; border-radius: 1.2; border-width: 0.2; border-color: #9b702c; cursor: pointer; }
+  .primary-label { font-size: 2.9; color: #172630; font-weight: 700; }
+  .label { font-size: 2.8; color: #f0f5ee; }
+  .button:hover { background-color: #2e5565; }
+  .primary:hover { background-color: #edc870; }
+  .city-name { font-family: 'Instrument Serif'; font-size: 7; color: #142b3e; }
+  .dossier-heading { flex-direction: row; justify-content: space-between; align-items: center; padding: 1.4; border-width: 0.15; border-color: #b88b43; border-radius: 1; }
+  .metric { flex-direction: column; gap: 0.4; padding: 1.5; background-color: #e1d0ab; border-radius: 1; }
+  .metric-value { font-size: 4; font-weight: 700; color: #152f43; }
+  .objective { font-size: 3.6; color: #fff2d6; padding: 2.2; background-color: #152f43; border-radius: 1.2; }
+  .bubble { flex-direction: column; padding: 1.8; gap: 0.5; background-color: #fff5df; border-radius: 2; border-width: 0.2; border-color: #b88b43; width: 83; }
+  .mascot { padding: 0.7; background-color: #e6cf98; border-radius: 7; border-width: 0.3; border-color: #af803a; cursor: pointer; }
+  .compass-image { width: 10; height: 10; }
+</style>
+<div id="case-surface" class="root">
+  <div class="eyebrow">WORLD TOUR: ROOM ZERO</div>
+  <div id="dossier-heading" class="dossier-heading">
+    <div id="dossier-city" class="city-name">LONDON</div>
+    <div class="row">
+      <div class="metric"><div class="eyebrow">EVIDENCE</div><div id="evidence-count" class="metric-value">0/4</div></div>
+      <div class="metric"><div class="eyebrow">PORTAL VITA</div><div id="vita-count" class="metric-value">0/80</div></div>
+    </div>
+  </div>
+  <div id="chapter-title" class="title">LONDON / WATERFRONT RELAY</div>
+  <div id="profile-heading" class="copy">Detective Kai / Travel assignment</div>
+  <div id="welcome-view" class="welcome-panel">
+    <img src="../textures/dossier-panorama.png" style="width: 102; height: 31; border-radius: 1.2;" />
+    <div class="eyebrow">LONDON / PARIS / CAIRO</div>
+    <div class="welcome-title">World Tour: Room Zero</div>
+    <div class="objective">Explore the city. Question the story. Prove it by hand.</div>
+    <div class="copy">1. Choose your role and meet the contacts. 2. Test their account with the instruments in Room Zero. 3. Secure Vita and earn your next destination.</div>
+    <div id="host-caption" class="copy">Welcome to Room Zero. In each city, meet the people who saw what happened, then test their accounts with your own hands.</div>
+    <div id="welcome-actions" class="row">
+      <div id="welcome-start" class="primary"><span class="primary-label">Choose your role</span></div>
+      <div id="welcome-audio" class="button"><span id="welcome-audio-label" class="label">Hear the welcome</span></div>
+      <div id="welcome-sound" class="button"><span id="welcome-sound-label" class="label">Sound off</span></div>
+    </div>
+    <div class="copy">Stay seated. Point and pinch to choose. Pinch near an instrument to lift it. Enable sound for Sarah's city guidance.</div>
+  </div>
+  <div id="tour-view" class="column" style="display: none;">
+    <div id="profile-row" class="row">
+      <div id="profile-detective" class="button"><span class="label">Detective Kai</span></div>
+      <div id="profile-writer" class="button"><span class="label">Mira Vale</span></div>
+      <div id="profile-tourist" class="button"><span class="label">My journey</span></div>
+      <div id="assist" class="button"><span id="assist-label" class="label">Relaxed: on</span></div>
+    </div>
+    <div id="tour-question" class="objective">Did the relay operate at 21:14 despite the operator's account?</div>
+    <div id="travel-notebook" class="copy">Discoveries 0/4 | At Arrival</div>
+    <div id="energy-ledger" class="copy">Vita 0 | Secured 0/80 | Credits 0 | Lumen 2</div>
+    <div id="encounter-status" class="copy">Safe route. Direct your traveller between the four stops.</div>
+    <div id="route-row" class="row">
+      <div id="go-arrival" class="button"><span id="arrival-label" class="label">Arrival</span></div>
+      <div id="go-market" class="button"><span id="market-label" class="label">Market</span></div>
+      <div id="go-quay" class="button"><span id="quay-label" class="label">Waterfront</span></div>
+      <div id="go-gate" class="button"><span id="gate-label" class="label">Gate</span></div>
+    </div>
+    <div id="activity-row" class="row">
+      <div id="meet" class="button"><span class="label">Meet / collect</span></div>
+      <div id="open-lab" class="button"><span class="label">Room Zero</span></div>
+      <div id="power-cell" class="button"><span class="label">Cell: 5 credits</span></div>
+      <div id="recover" class="button"><span class="label">Recovery task</span></div>
+      <div id="read-records" class="button"><span class="label">Notebook</span></div>
+    </div>
+    <div id="departure-row" class="row">
+      <div id="bank" class="button"><span class="label">Secure Vita</span></div>
+      <div id="depart" class="button"><span class="label">Activate portal</span></div>
+      <div id="city-stories" class="button"><span class="label">City stories</span></div>
+    </div>
+  </div>
+  <div id="lab-view" class="column" style="display: none;">
+  <div id="lab-heading" class="title">ROOM ZERO / LONDON</div>
+  <div id="lab-question" class="objective">What does the evidence establish?</div>
+  <div id="lab-claim" class="copy">Claim: "The shutter was closed at 21:14." Inspect all three instruments and rebuild the light path.</div>
+  <div id="lab-instruments" class="copy">Inspect the light source, barrier and receiver.</div>
+  <div id="lab-step" class="status">Inspect all three instruments before testing.</div>
+  <div id="notebook" class="copy">Evidence observed: 0 / 3. Contradiction not yet proved.</div>
+  <div id="time-row" class="row">
+    <div id="time-before" class="button"><span id="time-before-label" class="label">21:13</span></div>
+    <div id="time-pulse" class="button"><span id="time-pulse-label" class="label">21:14</span></div>
+    <div id="time-after" class="button"><span id="time-after-label" class="label">21:15</span></div>
+    <div id="test" class="button"><span class="label">Test account</span></div>
+  </div>
+  <div id="proof-row" class="row">
+    <div id="turn" class="button"><span id="turn-label" class="label">Turn shutter</span></div>
+    <div id="confront" class="button"><span class="label">Present proof</span></div>
+    <div id="deduce" class="button"><span class="label">Conclude finding</span></div>
+  </div>
+    <div id="debrief-view" class="column" style="display: none;">
+      <div id="debrief-title" class="title">YOUR FINDING</div>
+      <div id="debrief-body" class="objective">Your earned result appears here.</div>
+      <div id="debrief-controls" class="row">
+        <div id="debrief-prev" class="button"><span class="label">Previous</span></div>
+        <div id="debrief-next" class="button"><span id="debrief-page" class="label">Next / 1 of 3</span></div>
+        <div id="debrief-listen" class="button"><span class="label">Hear summary</span></div>
+      </div>
+    </div>
+    <div class="row"><div id="return-tour" class="button"><span class="label">Return to city</span></div></div>
+  </div>
+  <div id="story-view" class="column" style="display: none;">
+    <div id="story-title" class="title">City field guide</div>
+    <div id="story-claim" class="copy">Meet a contact first.</div>
+    <div id="story-fact" class="copy">Compare the account with the cited source.</div>
+    <div id="story-source" class="eyebrow">Official source</div>
+    <div id="story-progress" class="copy">Source checks 0/4</div>
+    <div id="story-answer-row" class="row">
+      <div id="story-supported" class="button"><span class="label">Claim supported</span></div>
+      <div id="story-correct" class="button"><span class="label">Correct the claim</span></div>
+      <div id="story-back" class="button"><span class="label">Return to city</span></div>
+    </div>
+  </div>
+  <div id="departure-view" class="column" style="display: none;">
+    <div id="departure-heading" class="title">PORTAL READY / PARIS</div>
+    <div id="onward-brief" class="objective">Your London findings are recorded.</div>
+    <div id="departure-actions" class="row">
+      <div id="travel-next" class="primary"><span id="travel-next-label" class="primary-label">Travel to Paris</span></div>
+      <div id="departure-notebook" class="button"><span class="label">Review findings</span></div>
+      <div id="journey-journal" class="button"><span class="label">Notebook</span></div>
+    </div>
+  </div>
+  <div id="status" class="status">Start at Arrival: meet the contact, then follow the records. Point at a red Drainer and pinch to freeze it.</div>
+  <div id="event-feedback" class="objective" style="height: 16; flex-shrink: 0; visibility: hidden;"><div id="event-caption" class="copy" style="color: #fff2d6;">Your next destination awaits.</div></div>
+  <div id="outcome" class="copy" style="display: none;">Your investigation outcome appears here.</div>
+  <div id="preview-controls" class="row">
+    <div id="preview-overview" class="button"><span class="label">Overview</span></div>
+    <div id="preview-bench" class="button"><span class="label">Bench view</span></div>
+    <div id="preview-read" class="button"><span class="label">Read panel</span></div>
+    <div id="preview-mode-label" class="eyebrow">Preview: overview</div>
+  </div>
+  <div id="controls-row" class="row">
+    <div id="xr-enter" class="button"><span class="label">Enter XR</span></div>
+    <div id="pause" class="button"><span id="pause-label" class="label">Pause</span></div>
+    <div id="reset" class="button"><span class="label">Restart</span></div>
+    <div id="xr-exit" class="button" style="display: none;"><span class="label">Exit XR</span></div>
+    <div id="settings" class="button"><span id="settings-label" class="label">Settings</span></div>
+    <div id="guide-toggle" class="button"><span id="guide-toggle-label" class="label">Talk / guide</span></div>
+  </div>
+  <div id="settings-view" class="column" style="display: none;">
+    <div id="feedback-options" class="row">
+      <div id="event-voice" class="button"><span id="event-voice-label" class="label">Sarah events: on</span></div>
+      <div id="reduced-effects" class="button"><span id="reduced-effects-label" class="label">Celebrations: on</span></div>
+    </div>
+    <div id="audio-row" class="row">
+      <div id="settings-sound" class="button"><span id="settings-sound-label" class="label">Music and effects off</span></div>
+      <div id="settings-music" class="button"><span id="settings-music-label" class="label">Music enabled</span></div>
+      <div id="settings-effects" class="button"><span id="settings-effects-label" class="label">Effects enabled</span></div>
+      <div id="mascot-restore" class="button"><span class="label">Show compass</span></div>
+    </div>
+    <div class="copy">Paused setup. Clear a reachable space. Recenter places the workspace in front of you; it stays there when you look away.</div>
+    <div id="placement-status" class="copy">Height +0 cm / distance +0 cm</div>
+    <div id="placement-row" class="row">
+      <div id="place-lower" class="button"><span class="label">Lower</span></div>
+      <div id="place-higher" class="button"><span class="label">Higher</span></div>
+      <div id="place-nearer" class="button"><span class="label">Nearer</span></div>
+      <div id="place-farther" class="button"><span class="label">Farther</span></div>
+      <div id="place-center" class="button"><span class="label">Recenter</span></div>
+    </div>
+    <div class="copy">Optional local save includes your display name, discoveries and progress. One slot on this browser/device. Nothing is sent online. Restart does not delete it.</div>
+    <div id="save-row" class="row">
+      <div id="save-checkpoint" class="button"><span class="label">Save here</span></div>
+      <div id="load-checkpoint" class="button"><span class="label">Load save</span></div>
+      <div id="delete-checkpoint" class="button"><span class="label">Delete save</span></div>
+    </div>
+    <div id="save-status" class="copy">Saving is manual. Close settings and resume when ready.</div>
+  </div>
+  <div id="guide-view" class="column" style="display: none;">
+    <div class="title">Field conversation</div>
+    <div class="copy">Journey paused. Ask a question, then close the guide and resume to act on the suggestion.</div>
+    <div id="guide-question" class="copy">Choose a question or use the browser text fallback.</div>
+    <div id="guide-answer" class="copy">Ask about the evidence, your next step or the city context.</div>
+    <div id="guide-action" class="copy">Suggestions do not grant evidence, energy or completion.</div>
+    <div id="guide-mode" class="eyebrow">Authored guide. No online model request.</div>
+    <div id="guide-question-row" class="row">
+      <div id="guide-evidence" class="button"><span class="label">Evidence?</span></div>
+      <div id="guide-next" class="button"><span class="label">Next step?</span></div>
+      <div id="guide-city" class="button"><span class="label">City context?</span></div>
+    </div>
+    <div class="copy">Online questions and explicitly recorded audio go through the server to OpenRouter / Meta. Saved display name, room maps and camera feeds are not attached. Audio is optional; it is not saved by the game. Provider processing still applies.</div>
+    <div id="guide-policy-row" class="row"><div id="guide-online" class="button"><span id="guide-online-label" class="label">Online AI: off</span></div></div>
+    <div id="guide-voice-status" class="copy" style="padding: 1.5; background-color: #e4d4b1;">Microphone stopped. No recording is saved.</div>
+    <div id="guide-voice-row" class="row">
+      <div id="guide-voice-toggle" class="button"><span id="guide-voice-toggle-label" class="label">Allow voice: off</span></div>
+      <div id="guide-voice-hold" class="button"><span class="label">Hold to speak / release to send</span></div>
+      <div id="guide-listen" class="button"><span id="guide-listen-label" class="label">Read replies: off</span></div>
+    </div>
+    <div class="eyebrow">Optional Sarah voice plays bundled recordings. Captions stay on.</div>
+  </div>
+  <div id="mascot-row" class="row" style="flex-direction: row-reverse; align-items: center;">
+    <div id="mascot-head" class="mascot"><img id="mascot-image" class="compass-image" src="../textures/compass.png" /></div>
+    <div id="mascot-bubble" class="bubble" style="display: none;">
+      <div id="mascot-mode" class="eyebrow">Hints on demand</div>
+      <div id="mascot-caption" class="copy">Need a hint? Select the compass.</div>
+    </div>
+  </div>
+  <div id="mascot-options" class="column" style="display: none;">
+    <div id="mascot-actions" class="row">
+      <div id="mascot-hint" class="primary"><span class="primary-label">Give me a hint</span></div>
+      <div id="mascot-guide" class="button"><span class="label">Ask the guide</span></div>
+      <div id="mascot-voice" class="button"><span id="mascot-voice-label" class="label">Voice off</span></div>
+    </div>
+    <div id="mascot-mode-row" class="row">
+      <div id="mascot-guided" class="button"><span class="label">Guided tour</span></div>
+      <div id="mascot-on-demand" class="button"><span class="label">On demand</span></div>
+      <div id="mascot-off" class="button"><span class="label">Guide off</span></div>
+      <div id="mascot-dock" class="button"><span id="mascot-dock-label" class="label">Dock left</span></div>
+      <div id="mascot-hide" class="button"><span class="label">Hide</span></div>
+    </div>
+  </div>
+  <div class="eyebrow">Point + pinch / pinch near instruments to lift / Settings adjusts reach</div>
+</div>

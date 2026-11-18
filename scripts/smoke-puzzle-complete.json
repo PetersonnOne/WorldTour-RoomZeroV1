@@ -1,0 +1,218 @@
+[
+  {
+    "name": "ecs_find_entities",
+    "entityRef": "panel",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    }
+  },
+  {
+    "arguments": {
+      "target": {
+        "y": 1.4064,
+        "x": -0.119115,
+        "z": -0.9
+      },
+      "device": "hand-right"
+    },
+    "name": "xr_look_at"
+  },
+  {
+    "arguments": {
+      "duration": 0.2,
+      "device": "hand-right"
+    },
+    "name": "xr_select"
+  },
+  {
+    "saveResult": "artifacts/puzzle-early-test.json",
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "Check the time"
+  },
+  {
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    },
+    "name": "ui_inspect"
+  },
+  {
+    "arguments": {
+      "target": {
+        "y": 1.4064,
+        "x": -0.400815,
+        "z": -0.9
+      },
+      "device": "hand-right"
+    },
+    "name": "xr_look_at"
+  },
+  {
+    "arguments": {
+      "duration": 0.2,
+      "device": "hand-right"
+    },
+    "name": "xr_select"
+  },
+  {
+    "saveResult": "artifacts/puzzle-recorded-time.json",
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "21:14"
+  },
+  {
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    },
+    "name": "ui_inspect"
+  },
+  {
+    "arguments": {
+      "target": {
+        "y": 1.32,
+        "x": -0.422325,
+        "z": -0.9
+      },
+      "device": "hand-right"
+    },
+    "name": "xr_look_at"
+  },
+  {
+    "arguments": {
+      "duration": 0.2,
+      "device": "hand-right"
+    },
+    "name": "xr_select"
+  },
+  {
+    "saveResult": "artifacts/puzzle-turn.json",
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "Shutter turned"
+  },
+  {
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    },
+    "name": "ui_inspect"
+  },
+  {
+    "arguments": {
+      "target": {
+        "y": 1.4064,
+        "x": -0.119115,
+        "z": -0.9
+      },
+      "device": "hand-right"
+    },
+    "name": "xr_look_at"
+  },
+  {
+    "arguments": {
+      "duration": 0.2,
+      "device": "hand-right"
+    },
+    "name": "xr_select"
+  },
+  {
+    "saveResult": "artifacts/puzzle-proof.json",
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "Contradiction proved"
+  },
+  {
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    },
+    "name": "ui_inspect"
+  },
+  {
+    "arguments": {
+      "target": {
+        "y": 1.32,
+        "x": -0.109665,
+        "z": -0.9
+      },
+      "device": "hand-right"
+    },
+    "name": "xr_look_at"
+  },
+  {
+    "arguments": {
+      "duration": 0.2,
+      "device": "hand-right"
+    },
+    "name": "xr_select"
+  },
+  {
+    "saveResult": "artifacts/puzzle-confront.json",
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "My account was wrong"
+  },
+  {
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    },
+    "name": "ui_inspect"
+  },
+  {
+    "arguments": {
+      "target": {
+        "y": 1.32,
+        "x": 0.225405,
+        "z": -0.9
+      },
+      "device": "hand-right"
+    },
+    "name": "xr_look_at"
+  },
+  {
+    "arguments": {
+      "duration": 0.2,
+      "device": "hand-right"
+    },
+    "name": "xr_select"
+  },
+  {
+    "saveResult": "artifacts/puzzle-deduce.json",
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#status"
+    },
+    "expectText": "Case reconstructed"
+  },
+  {
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#notebook"
+    },
+    "name": "ui_inspect"
+  },
+  {
+    "name": "browser_screenshot",
+    "saveImage": "artifacts/runtime-completed.png",
+    "arguments": {}
+  }
+]

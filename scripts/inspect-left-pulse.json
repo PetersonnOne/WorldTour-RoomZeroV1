@@ -1,0 +1,7 @@
+[
+  {
+    "name": "xr_get_device_state",
+    "arguments": {},
+    "saveResult": "artifacts/left-hand-device-state.json"
+  }
+]

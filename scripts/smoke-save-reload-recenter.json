@@ -1,0 +1,223 @@
+[
+  {
+    "name": "xr_get_session_status",
+    "arguments": {}
+  },
+  {
+    "name": "xr_accept_session",
+    "arguments": {}
+  },
+  {
+    "name": "xr_set_input_mode",
+    "arguments": {
+      "mode": "hand"
+    }
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0.25,
+        "y": 1.15,
+        "z": -0.2
+      }
+    }
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Workspace Anchor$"
+    },
+    "entityRef": "workspace"
+  },
+  {
+    "uiClick": "reset",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "uiClick": "meet",
+    "parents": [
+      "tour-view",
+      "activity-row"
+    ]
+  },
+  {
+    "uiClick": "settings",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "headset",
+      "position": {
+        "x": 0.2,
+        "y": 1.1,
+        "z": 0.1
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "uiClick": "place-center",
+    "parents": [
+      "settings-view",
+      "placement-row"
+    ]
+  },
+  {
+    "name": "ecs_query_entity",
+    "arguments": {
+      "entityIndex": "$workspace"
+    },
+    "expectPosition": [
+      0.2,
+      -0.35,
+      0.1
+    ],
+    "saveResult": "artifacts/workspace-seated-recenter.json"
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "headset",
+      "position": {
+        "x": 0,
+        "y": 1.6,
+        "z": 0
+      },
+      "orientation": {
+        "pitch": 0,
+        "yaw": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "uiClick": "place-center",
+    "parents": [
+      "settings-view",
+      "placement-row"
+    ]
+  },
+  {
+    "uiClick": "save-checkpoint",
+    "parents": [
+      "settings-view",
+      "save-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#save-status"
+    },
+    "expectText": "Saved on this browser"
+  },
+  {
+    "name": "browser_reload_page",
+    "arguments": {}
+  },
+  {
+    "name": "ecs_find_entities",
+    "arguments": {
+      "namePattern": "^Case Panel$"
+    },
+    "entityRef": "panel"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#travel-notebook"
+    },
+    "expectText": "Discoveries 0/4"
+  },
+  {
+    "name": "xr_accept_session",
+    "arguments": {}
+  },
+  {
+    "name": "xr_set_input_mode",
+    "arguments": {
+      "mode": "hand"
+    }
+  },
+  {
+    "name": "xr_set_transform",
+    "arguments": {
+      "device": "hand-right",
+      "position": {
+        "x": 0.25,
+        "y": 1.15,
+        "z": -0.2
+      }
+    }
+  },
+  {
+    "uiClick": "settings",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "uiClick": "load-checkpoint",
+    "parents": [
+      "settings-view",
+      "save-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#save-status"
+    },
+    "expectText": "Restored",
+    "saveResult": "artifacts/checkpoint-after-browser-reload.json"
+  },
+  {
+    "uiClick": "settings",
+    "parents": [
+      "controls-row"
+    ]
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#travel-notebook"
+    },
+    "expectText": "Discoveries 1/4"
+  },
+  {
+    "name": "ui_inspect",
+    "arguments": {
+      "entityIndex": "$panel",
+      "selector": "#pause-label"
+    },
+    "expectText": "Resume"
+  },
+  {
+    "uiClick": "xr-exit",
+    "parents": [
+      "controls-row"
+    ]
+  }
+]
